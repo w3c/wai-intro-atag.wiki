@@ -10,9 +10,9 @@ When people think of healthcare accessibility - one of the first things that com
 
 Having accessible information for current and potential users of your healthcare service is critical and 'make or break' if a patient gets the healthcare they need in a timely manner. Not doing so, has legal consequences in the US where a lack of accessible information violates Section 504 of the Rehabilitation Act. Section 1557 of the Affordable Care Act (ACA) prohibits discrimination based on disability and integrates with other anti-discrimination and civil rights legislation.
 
- The COVID pandemic has also highlighted the need for a more digitally inclusive healthcare system, and this can be achieved by being aware of the benefits of accessibility, and accessible tools. 
+The COVID pandemic has also highlighted the need for a more digitally inclusive healthcare system, and this can be achieved by being aware of the benefits of accessibility, and accessible tools. 
 
- The good news is with some care and attention, you and others in your healthcare team can create accessible information that is inclusive to healthcare providers and staff with disabilities, as well as the public.
+The good news is with some care and attention, you and others in your healthcare team can create accessible information that is inclusive to healthcare providers and staff with disabilities, as well as the public.
 
 
 === How using accessible authoring tools helps === 
