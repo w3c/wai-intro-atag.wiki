@@ -1,6 +1,6 @@
 == Overview ==
 
-The majority of digital content is generated using authoring tools, but those who generate this content don't think they are using an 'authoring tool'. Ordinary people just don't think in these terms. Whether they use a content management system (CMS), code, video or graphics editors -  these tools have a primary role in guiding and supporting users in creating accessible content.
+Authoring tools are used to generate the majority of digital content, but those who generate this content don't think they are using an 'authoring tool'. Ordinary people just don't think in these terms. Whether they use a content management system (CMS), code, video or graphics editors -  these tools have a primary role in guiding and supporting users in creating accessible content.
 
 Using a tool that supports the creation of accessible content, as well as being accessible itself, is the sweet spot we want to hit. These tools are, by nature, more inclusive and can greatly improve the efficiency of designers, developers, and content authors in employment, education and other contexts.
 
@@ -49,7 +49,7 @@ There are some common takeaways that we would like to make that can be either ad
 * Promote learn about simple, non-technical thing's user can do to create accessible content with authoring - this could be structuring content using headings, clear descriptive link text etc.
 * Promote positive engagement with vendors to ask for more or improved accessibility if not satisfied.
 * Raise awareness of ATAG.
-* Encourage procurers to check the documentation of the system they aim to use to ensure it supports accessibility, and that this can be measure using ATAG.
+* Encourage procurers to check the documentation of the system they aim to use, to ensure it supports accessibility. You can suggest that this can be measured using ATAG. You could ask for report, and point them towards the ‘[https://www.w3.org/WAI/atag/report-tool/ ATAG Report Tool]’.
 * Do not disable accessibility related features in tooling.
 * When building industry-specific tools, ensure accessibility is supported by the content creation aspects of the tool.
 * When building industry-specific tools, make sure each sector develops according to ATAG.
@@ -71,6 +71,9 @@ The following are some suggested topics for the briefs described above, from whi
 === Audience: Product Owners, Content Designers, Writers, Designers Producers, 3-party services, etc. ===
 ==== Key Messages ====
 * Digital publishing tools need to be accessible to everyone, including staff with disabilities working in getting content online.
+* the output of these tools should be accessible to end users
+* staff should be assisted in getting their accessibility right, e.g. with automated checks, prompts for table captions, form labels or image alternatives, etc
+
 * These include CMS, blogging tools, wikis, video creation tools, graphics tools, presentation tools.
 
 == Option 3: Education ==
@@ -89,7 +92,7 @@ The following are some suggested topics for the briefs described above, from whi
 === Audience: End-Users, e.g. marketing departments, influencers, product owners, innovation managers, etc. ===
 ==== Key Messages ====
 * Your postings may not be accessible to everyone
-* Most platforms provide accessibility features that are easy to use - should we provide examples?
+* Most platforms provide accessibility features that are easy to use - such as providing alternate text for images.
 * Social media postings need to be accessible for everyone
 * Many social media platforms provide accessibility features
 * You also need to provide features if you want to be relevant
