@@ -1,6 +1,3 @@
-
-==Publishing - authoring tools brief ideas (DRAFT) ==
-
 The following are questions and potential headings:
 
 * What is the scope? How are we defining publishing?
@@ -8,7 +5,7 @@ The following are questions and potential headings:
 
 === Some possible areas: ===
 
-* EPUB, e-books, audio books. 
+* EPUB, e-books, audiobooks. 
 * What distinguished the user needs and requirements for the publishing space from any other web content?
 * What about tooling for EPUB?
 * What about the tooling for audiobooks? Sequencing, recording
@@ -23,14 +20,14 @@ https://www.w3.org/TR/epub-a11y-11/
 
 * Machine readable metadata
 
-<code>
+<pre>
 Accessibility Metadata (raw)
 accessModeSufficient: textual 
 accessModeSufficient: textual visual
 accessibilitysummary: This publication includes markup to enable access for screen readers.
-accessibilityHazard: no Sound, no Flashing, no Motion Simliation
+accessibilityHazard: no Sound, no Flashing, no Motion Simulation
 dcterms:conformsto: http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-a
-</code>
+</pre>
 
 * User Experience Guide for Displaying Accessibility Metadata
 
@@ -40,7 +37,6 @@ Provide guidance to distributors and retailers for:
 * Harmonize accessibility metadata of different metadata formats.
 
 Retailers and the distributors. Firstly, how should they interpret the accessibility metadata in the right way and then how to display it to users in a user-friendly way?
-
 
 
 * Harmonization of the accessibility metadata of different metadata formats so that your users get the same accessibility information, no matter which accessibility metadata format was being used.
