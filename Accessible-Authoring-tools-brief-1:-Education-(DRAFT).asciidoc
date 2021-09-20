@@ -6,7 +6,7 @@ This page gets you started in understanding some key points, as well as explanat
 
 === Introduction: Accessible tools in education: ===
 
-In your school or university, using tools that support both the creation of accessible content for your students, and being accessible itself, is the goal. Accessible tools are more inclusive and can greatly improve the efficiency of teachers and students.
+In your school or university, using tools that support the creation of accessible content for your students is the goal. The tool itself should be accessible to people with disabilities. Accessible tools are more inclusive and can greatly improve the efficiency of teachers and students.
 
 Where a teacher or lecturer has little knowledge of accessibility, a good tool can also assist you to produce accessible content by making suggestions that are appropriate at different stages in the writing or content creation process. This applies equally to creating PDF documents or videos.
 
@@ -34,11 +34,13 @@ There are many things to consider - and a good, accessible authoring tool, shoul
 
 Procurers of technology for use in education and the workplace have a responsibility to choose tools that support people with disabilities, so the tool is not itself a barrier and is usable by the broadest audience.
 
-Ensure when choosing new tools you ask your vendor about accessibility, check any  Voluntary Product Accessibility Template (VPAT)/Accessibility Conformance Report (ACR) to be happily the tool will meet your needs. 
+Ensure when choosing new tools you ask your vendor about accessibility. Let them know about the [https://www.w3.org/WAI/atag/report-tool/ ATAG Report Tool].
+
+Check any  Voluntary Product Accessibility Template (VPAT)/Accessibility Conformance Report (ACR) to be happily the tool will meet your needs. 
 
 Getting this right can be tricky, as it needs buy-in from management, to make accessibility a core requirement of the tools you use on campus. This can be made easier by making sure you only use tools that support accessibility in your school or university. 
 
-This is not as difficult as it sounds! Many off the shelf content management systems have WYSIWYG that support accessibility, or programs you use to create offline documents also have tools that support accessibility. Sometimes it is just a matter of knowing where to look.
+This is not as difficult as it sounds! Many off the shelf content management systems have WYSIWYG that support accessibility, or programs you use to create offline documents also have tools that support accessibility. Sometimes it is just a matter of knowing where to look - for example, see our [https://www.google.com/url?q=http://wai-authoring-tools.netlify.com/&sa=D&source=editors&ust=1632142595052000&usg=AOvVaw2rkkzOsCDTDgymZ8kZwHDC list of authoring tools].
 
 You may even already be making documents more accessible, but not even know it. Chances are, you are already making content accessible in your Word documents by using document styles! For more, see [# Create accessible Word documents.]
 
