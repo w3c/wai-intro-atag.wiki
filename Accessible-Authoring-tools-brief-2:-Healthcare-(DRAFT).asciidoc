@@ -29,7 +29,7 @@ Understanding the process for 'accessible authoring' and production is also impo
 
 * Ensure any WYSIWYG edit will support your accessibility needs.
 
-There are many things to consider - and a good accessible authoring tool, should help with this process. Combined with some sound basic knowledge of accessibility, you will be well on your way to creating more accessible experiences for your students.
+There are many things to consider - and a good, accessible authoring tool, should help with this process. Combined with some sound basic knowledge of accessibility, you will be well on your way to creating more accessible experiences for your students.
 
 
 
