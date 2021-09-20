@@ -1,9 +1,8 @@
 The following are questions and potential headings:
 
-* What is the scope? How are we defining publishing?
+* Q: What is the scope? How are we defining publishing?
 
-
-=== Some possible areas: ===
+=== Some possible areas and headings ===
 
 * EPUB, e-books, audiobooks. 
 * What distinguished the user needs and requirements for the publishing space from any other web content?
@@ -16,8 +15,7 @@ https://www.w3.org/TR/epub-a11y-11/
 * Accessibility metadata: improving the accessibility of your publications.
 * Digital publishing ecosystem
 * WCAG 3 and publishing
-
-
+* User Experience Guide for Displaying Accessibility Metadata
 * Machine readable metadata
 
 <pre>
@@ -29,15 +27,13 @@ accessibilityHazard: no Sound, no Flashing, no Motion Simulation
 dcterms:conformsto: http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-a
 </pre>
 
-* User Experience Guide for Displaying Accessibility Metadata
-
 Provide guidance to distributors and retailers for:
+
 * How to interpret machine-readable accessibility metadata.
 * How to display it to users in a user-friendly way.
 * Harmonize accessibility metadata of different metadata formats.
 
 Retailers and the distributors. Firstly, how should they interpret the accessibility metadata in the right way and then how to display it to users in a user-friendly way?
-
 
 * Harmonization of the accessibility metadata of different metadata formats so that your users get the same accessibility information, no matter which accessibility metadata format was being used.
 
