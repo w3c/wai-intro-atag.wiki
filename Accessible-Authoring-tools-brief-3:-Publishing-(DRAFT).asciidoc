@@ -1,8 +1,6 @@
-The following are questions and potential headings:
+The following are questions, areas to explore and potential headings:
 
 * Q: What is the scope? How are we defining publishing?
-
-=== Some possible areas and headings ===
 
 * EPUB, e-books, audiobooks. 
 * What distinguished the user needs and requirements for the publishing space from any other web content?
