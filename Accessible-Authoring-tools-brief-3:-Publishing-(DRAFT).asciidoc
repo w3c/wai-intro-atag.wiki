@@ -16,15 +16,6 @@ https://www.w3.org/TR/epub-a11y-11/
 * User Experience Guide for Displaying Accessibility Metadata
 * Machine readable metadata
 
-<pre>
-Accessibility Metadata (raw)
-accessModeSufficient: textual 
-accessModeSufficient: textual visual
-accessibilitysummary: This publication includes markup to enable access for screen readers.
-accessibilityHazard: no Sound, no Flashing, no Motion Simulation
-dcterms:conformsto: http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-a
-</pre>
-
 Provide guidance to distributors and retailers for:
 
 * How to interpret machine-readable accessibility metadata.
