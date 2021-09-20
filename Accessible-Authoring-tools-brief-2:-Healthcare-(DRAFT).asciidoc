@@ -6,11 +6,11 @@ This page gets you started in understanding some key points, as well as explanat
 
 === Introduction: Accessible tools in healthcare: ===
 
-When people think of healthcare accessibility - one of the first things that comes to mind is access to the building, if it is a walk-in clinic, or pharmacy, or whether you can get seen by a consultant and get the healthcare you need in the first place! What is not often considered is the first points of contact for the public, such as your services' website, it's content and any alternatives or any app a patient may use to access healthcare services and related information. 
+When people think of healthcare accessibility - one of the first things that comes to mind is access to the building. If it is a walk-in clinic, or pharmacy, or whether you can get seen by a consultant to get the healthcare you need in the first place! What is not often considered is the first points of contact for the public, such as your services' website, it's content and any alternatives or any app a patient may use to access healthcare services and related information. 
 
 Having accessible information for current and potential users of your healthcare service is critical and 'make or break' if a patient gets the healthcare they need in a timely manner. Not doing so, has legal consequences in the US where a lack of accessible information violates Section 504 of the Rehabilitation Act. Section 1557 of the Affordable Care Act (ACA) prohibits discrimination based on disability and integrates with other anti-discrimination and civil rights legislation.
 
-The COVID pandemic has also highlighted the need for a more digitally inclusive healthcare system, and this can be achieved by being aware of the benefits of accessibility, and accessible tools. 
+The COVID pandemic has also highlighted the need for a more digitally inclusive healthcare system. This can be achieved by being aware of the benefits of accessibility, and accessible tools. 
 
 The good news is with some care and attention, you and others in your healthcare team can create accessible information that is inclusive to healthcare providers and staff with disabilities, as well as the public.
 
@@ -40,6 +40,7 @@ Fixing accessibility issues when writing or creating content can greatly reduce 
 === Practical things you can do ===
 
 
+* You can review the ‘[https://www.w3.org/WAI/standards-guidelines/atag/glance/ ATAG at a Glance]’ document and offer it to your suppliers. This is a good way for everyone to have a grasp of what they should be looking for. 
 * Support healthcare workers with disabilities with accessible information and tools.
 * Ensure the tools you use whether form generators, site builders, "Save as HTML" have accessibility checkers and features.
 * Support patients with disabilities and make sure digital paperwork, health record information is accessible to people with disabilities.
