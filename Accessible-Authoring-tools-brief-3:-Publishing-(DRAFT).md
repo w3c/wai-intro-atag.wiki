@@ -32,7 +32,7 @@ When it comes to consuming content, users have varying preferences. Some users m
 
 ### Structure
 
-If the publication allows users to skip to chapters, sections or headings directly, this can vastly improve wayfinding.
+If the publication allows users to skip to chapters, sections or headings directly, by use of a detailed linked table of contents or structural markup that can be interpreted by reading software, this can vastly improve wayfinding. Search functionality may help too.
 
 ### Reading order
 
@@ -48,7 +48,13 @@ _source (search “Text to speech” (TTS)): https://www.accessiblebooksconsorti
 
 For content that isn't text, like graphs, text alternatives can be embedded in the publication, so that users with visual impairments can access the content. 
 
+### Accessible editions
+
+Some books have specific accessible versions, such as large print or Braille editions.
+
 ## Accessibility metadata
+
+Whether a publication is accessible or not, people will want to find out about that. Metadata helps users find content that meets their needs, and informs them of potential barriers and availability of specific formats. 
 
 ### For users
 
@@ -58,7 +64,7 @@ Publishers can provide information about:
 * which accessibility features are available (eg text alternatives, large print, ability to change display values like font and spacing ([source for possible values](https://www.w3.org/wiki/WebSchemas/Accessibility#accessibilityFeature_in_detail))
 * which accessibility hazards may be present (eg flashing content, sound)
 
-They can also provide a human-readable summary about accessibility specifics.
+They can also provide a human-readable summary about accessibility specifics, so that users have a quick way to assess a publication's accessibility.
 
 ### For machines
 
@@ -93,7 +99,7 @@ Find out more:
 
 ### Workflow
 
-_This page discusses an 'XML-first workflow' https://www.accessiblebooksconsortium.org/publishing/en/accessible_best_practice_guidelines_for_publishers.html_
+_This page discusses an 'XML-first workflow' https://www.accessiblebooksconsortium.org/publishing/en/accessible_best_practice_guidelines_for_publishers.html; do we want to go into workflow?_
 
 ## Sources
 
