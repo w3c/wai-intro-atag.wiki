@@ -1,20 +1,16 @@
 This page gets you started with  accessible publishing. We will cover what users with disabilities need to find, select and read books, and explain how to achieve that technically. 
 
-_Hidde: does 'books' cover publishing? are there non-books tht this is about? I'm thinking audiobooks, ebooks etc all fall under 'books'? 'Publications' is safer, but less concrete?_
+_Hidde: Does 'books' cover publishing? Are there non-books that this is about? I'm thinking audiobooks, ebooks etc all fall under 'books'? 'Publications' is safer, but maybe less concrete?_
 
 ## Introduction
 
-Lots of publications have accessibility features like large print, font choices, image descriptions and more. For people who rely on such features, it is essential that these are easy to find in libraries, online and in bookshops. 
+Many publications have excellent accessibility features like large print, font choices, image descriptions and more. For people who rely on such features, it is essential that these are easy to find in physical libraries, bookshops and online. 
 
-_Hidde: maybe useful to start positively / glass half full kind of? After this, I'll add advantages for publishers_
-
-For publishers, making content accessible to a wide range of people has plenty of advantages. Publishing accessibly is the right thing to do, ethically speaking, and it helps global publishers stay on top of legal requirements. It can also increase their market size, with many more people able to find and consume their content. Moreover, accessibility features can benefit all of your readers, not just those with specific impairments. 
-
-_Hidde: 'stay on top of legal requirements', this is intentionally vague, not sure if too vague?_
+For publishers, making content accessible and supporting many of these accessibility features has plenty of advantages. Publishing accessibly is the right thing to do, ethically speaking, and it helps global publishers meet their legal requirements. It also can increase market size, with many more people able to find and consume their content in a way that supports their needs. Moreover, accessibility features can benefit all of your readers, not just those with specific impairments. 
 
 ## How accessible publishing helps
 
-Accessible publishing ensures people can easily find publications with specific accessibility features, learn about potential hazards and consume content in a way that works for them.
+Accessible publishing ensures people can easily find publications with specific accessibility features, learn about potential hazards, and consume content in a way that works for them.
 
 ## Accessibility features in publications
 
@@ -60,9 +56,9 @@ Whether a publication is accessible or not, people will want to find out about t
 
 Publishers can provide information about: 
 
-* how the content can be perceived (eg auditorily, textually, visually)
-* which accessibility features are available (eg text alternatives, large print, ability to change display values like font and spacing ([source for possible values](https://www.w3.org/wiki/WebSchemas/Accessibility#accessibilityFeature_in_detail))
-* which accessibility hazards may be present (eg flashing content, sound)
+* How content can be perceived (e.g. auditory, textually, visually)
+* Which accessibility features are available (e.g. text alternatives, large print, ability to change display values like font and spacing ([source for possible values](https://www.w3.org/wiki/WebSchemas/Accessibility#accessibilityFeature_in_detail))
+* Which accessibility hazards may be present (e.g. flashing content, sound)?
 
 They can also provide a human-readable summary about accessibility specifics, so that users have a quick way to assess a publication's accessibility.
 
@@ -108,8 +104,6 @@ _This page discusses an 'XML-first workflow' https://www.accessiblebooksconsorti
 * [Accessibility Publishing Best Practice Guidelines for Publishers](https://www.accessiblebooksconsortium.org/publishing/en/accessible_best_practice_guidelines_for_publishers.html)
 
 *** 
-
-<span id=structure></span>
 
 The following are questions, areas to explore and potential headings:
 
