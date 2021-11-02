@@ -1,6 +1,6 @@
 This page gets you started with  accessible publishing. We will cover what users with disabilities need to find, select and read books, and explain how to achieve that technically. 
 
-_Hidde: Does 'books' cover publishing? Are there non-books that this is about? I'm thinking audiobooks, ebooks etc all fall under 'books'? 'Publications' is safer, but maybe less concrete?_
+_Q: Does 'books' cover publishing? Are there non-books that this is about? I'm thinking audiobooks, ebooks etc all fall under 'books'? 'Publications' is safer, but maybe less concrete?_
 
 ## Introduction
 
@@ -16,7 +16,7 @@ Accessible publishing ensures people can easily find publications with specific 
 
 There are a number of features that can make publications more accessible for users. 
 
-_Hidde: these are partially taken from [accessibilityFeature in detail](https://www.w3.org/wiki/WebSchemas/Accessibility#accessibilityFeature_in_detail), need to attribute_
+_Q: these are partially taken from [accessibilityFeature in detail](https://www.w3.org/wiki/WebSchemas/Accessibility#accessibilityFeature_in_detail), need to attribute_
 
 ### Equivalent page numbers
 
