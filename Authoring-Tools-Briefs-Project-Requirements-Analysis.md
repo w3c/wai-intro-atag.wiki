@@ -144,7 +144,7 @@ from online healthcare systems.
 
 **Requirements to discuss: [TBD]**
 
-## Future Ideas Could Include
+## Future Ideas, Out of Scope for Now
 
 ### Remote Meetings
 
