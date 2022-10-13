@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This page explores the creation of a set of briefs to raise awareness on and
+This page explores the creation of a set of briefs to raise awareness of and
 uptake of the [Authoring Tools Accessibility Guidelines
 (ATAG)](http://www.w3.org/TR/ATAG20/).
 
