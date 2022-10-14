@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This page explores the creation of a set of briefs to raise awareness of and
+This page explores the creation of a set of briefs to raise awareness on and
 uptake of the [Authoring Tools Accessibility Guidelines
 (ATAG)](http://www.w3.org/TR/ATAG20/).
 
@@ -57,7 +57,7 @@ Some of this guidance can be derived from
 
     -   Healthcare providers
 
--   Indirect (terciary) audiences:
+-   Indirect (tertiary) audiences:
 
     -   Project managers
 
@@ -70,7 +70,7 @@ Some of this guidance can be derived from
     course creators to produce accessible content
 
 -   We are publishing a book in several formats, including word processing,
-    HTML, and ePub. We need to know which accessibility requirements fall undder
+    HTML, and ePub. We need to know which accessibility requirements fall under
     the publishing process
 
 -   We are developing a tool for healthcare providers to communicate with their
@@ -144,7 +144,7 @@ from online healthcare systems.
 
 **Requirements to discuss: [TBD]**
 
-## Future Ideas, Out of Scope for Now
+## Future Ideas Could Include
 
 ### Remote Meetings
 
