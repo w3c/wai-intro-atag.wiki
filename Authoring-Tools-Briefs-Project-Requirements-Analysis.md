@@ -47,6 +47,14 @@ Some of this guidance can be derived from
     -   Project managers
     -   Product owners
 
+## Goals
+
+Help tool vendors to:
+
+-    understand that ATAG applies to them
+-    appreciate the value of ATAG
+-    meet ATAGG.
+
 ## Use Cases
 
 -   We are hosting an accessible course on our XYZ eLearning platform. We need
@@ -57,14 +65,6 @@ Some of this guidance can be derived from
     the publishing process
 -   We are developing a tool for healthcare providers to communicate with their
     patients. We need to know what accessibility requirements we should consider
-
-## Goals
-
-Help tool vendors to:
-
--    understand that ATAG applies to them
--    appreciate the value of ATAG
--    meet ATAGG.
 
 ## Proposal
 
