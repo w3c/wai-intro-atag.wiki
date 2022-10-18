@@ -68,15 +68,13 @@ These would be based on [ATAG at a glance](https://www.w3.org/WAI/standards-guid
     -   previews
     -   automatically generated content
     -   keyboard
--   Provide guidance for creating accessible content, including for:
+-   Provide features and guidance for producing accessible content, including for:
     -   managing alternatives to non-text content
     -   accessible templates
     -   accessible pre-authored content 
     -   checking and repairing accessibility problems
     -   documentation showing how to create accessible content
--   Ensure authors can create accessible content using your tool
 -   Ensure accessibility information is preserved
--   Ensure the availability of features that support the production of accessible content
 -   Make alternative content available for content authors
 -   Give authors enough time
 -   Avoid content that can cause seizures
