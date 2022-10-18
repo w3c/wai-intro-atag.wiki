@@ -37,11 +37,11 @@ Some of this guidance can be derived from
 
 ## Audiences
 -   Primary audiences:
-    -   Authoring tool creators
-    -   Authoring tool vendors
+    -   Authoring tool creators who develop education, publishing, and social  authoring tools
+    -   Authoring tool vendors who sell education, publishing, and social  authoring tools
 -   Secondary audiences:
-    -   Content publishers
-    -   Content creators
+    -   Instructors/course creators
+    -   Content creators/publishers
     -   Healthcare providers
 -   Indirect (tertiary) audiences:
     -   Project managers
@@ -58,31 +58,13 @@ Some of this guidance can be derived from
 -   We are developing a tool for healthcare providers to communicate with their
     patients. We need to know what accessibility requirements we should consider
 
-## Requirements to Discuss
+## Goals
 
-These would be based on [ATAG at a glance](https://www.w3.org/WAI/standards-guidelines/atag/glance/) document, and will be adapted to the three proposed sectors.
+Help tool vendors to:
 
--   Make your tool's user interface accessible, including
-    -   web and non-web functionality
-    -   editing views
-    -   previews
-    -   automatically generated content
-    -   keyboard
--   Provide features and guidance for producing accessible content, including for:
-    -   managing alternatives to non-text content
-    -   accessible templates
-    -   accessible pre-authored content 
-    -   checking and repairing accessibility problems
-    -   documentation showing how to create accessible content
--   Ensure accessibility information is preserved
--   Make alternative content available for content authors
--   Give authors enough time
--   Avoid content that can cause seizures
--   Support navigation and orientation  in editing views through:
-    -   structure
-    -   programmatic relations
-    -   search functionality
--   Help authors avoid and correct mistakes
+-    understand that ATAG applies to them
+-    appreciate the value of ATAG
+-    meet ATAGG.
 
 ## Proposal
 
@@ -151,3 +133,30 @@ school, faculty, work, and other environments.
 **References**
 -   [Collaboration tool
     accessibility](https://www.w3.org/WAI/APA/task-forces/research-questions/wiki/Collaboration_Tool_Accessibility)
+
+## Requirements to Discuss (archived)
+
+These would be based on [ATAG at a glance](https://www.w3.org/WAI/standards-guidelines/atag/glance/) document, and will be adapted to the three proposed sectors.
+
+-   Make your tool's user interface accessible, including
+    -   web and non-web functionality
+    -   editing views
+    -   previews
+    -   automatically generated content
+    -   keyboard
+-   Provide features and guidance for producing accessible content, including for:
+    -   managing alternatives to non-text content
+    -   accessible templates
+    -   accessible pre-authored content 
+    -   checking and repairing accessibility problems
+    -   documentation showing how to create accessible content
+-   Ensure accessibility information is preserved
+-   Make alternative content available for content authors
+-   Give authors enough time
+-   Avoid content that can cause seizures
+-   Support navigation and orientation  in editing views through:
+    -   structure
+    -   programmatic relations
+    -   search functionality
+-   Help authors avoid and correct mistakes
+
