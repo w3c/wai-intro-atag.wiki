@@ -8,20 +8,15 @@ uptake of the [Authoring Tools Accessibility Guidelines
 
 Target sectors could include:
 
--   Publishing
-
 -   Education
-
+-   Publishing
 -   Healthcare
 
 Future ideas (out of scope for now) could include:
 
 -   Remote meeting tools
-
 -   Collaborative editing
-
 -   Social media
-
 -   Banking
 
 Previous ideas are in [Authoring Tools Briefs
@@ -37,30 +32,19 @@ and use cases.
 Some of this guidance can be derived from
 
 -   [ATAG at a glance](https://www.w3.org/WAI/standards-guidelines/atag/glance/)
-
 -   [Implementing ATAG 2.0](https://www.w3.org/TR/IMPLEMENTING-ATAG20/) Working
     Group Note
 
 ## Audiences
-
 -   Primary audiences:
-
     -   Authoring tool creators
-
     -   Authoring tool vendors
-
 -   Secondary audiences:
-
     -   Content publishers
-
     -   Content creators
-
     -   Healthcare providers
-
 -   Indirect (tertiary) audiences:
-
     -   Project managers
-
     -   Product owners
 
 ## Use Cases
@@ -68,29 +52,52 @@ Some of this guidance can be derived from
 -   We are hosting an accessible course on our XYZ eLearning platform. We need
     to know what requirements we have to implement on the platform for enabling
     course creators to produce accessible content
-
 -   We are publishing a book in several formats, including word processing,
     HTML, and ePub. We need to know which accessibility requirements fall under
     the publishing process
-
 -   We are developing a tool for healthcare providers to communicate with their
     patients. We need to know what accessibility requirements we should consider
+
+## Requirements to Discuss
+
+These would be based on [ATAG at a glance](https://www.w3.org/WAI/standards-guidelines/atag/glance/) document, and will be adapted to the three proposed sectors.
+
+-   Make your tool's user interface accessible, including
+    -   web and non-web functionality
+    -   editing views
+    -   previews
+    -   automatically generated content
+    -   keyboard
+-   Provide guidance for creating accessible content, including for:
+    -   managing alternatives to non-text content
+    -   accessible templates
+    -   accessible pre-authored content 
+    -   checking and repairing accessibility problems
+    -   documentation showing how to create accessible content
+-   Ensure authors can create accessible content using your tool
+-   Ensure accessibility information is preserved
+-   Ensure the availability of features that support the production of accessible content
+-   Make alternative content available for content authors
+-   Give authors enough time
+-   Avoid content that can cause seizures
+-   Support navigation and orientation  in editing views through:
+    -   structure
+    -   programmatic relations
+    -   search functionality
+-   Help authors avoid and correct mistakes
 
 ## Proposal
 
 We propose to create three briefs for the following sectors.
 
--   Publishing
-
 -   Education
-
+-   Publishing
 -   Healthcare
 
 These briefs could live under
 
--   “W3c/WAI” -\> “Standards/Guidelines” \> “Authoring Tools – ATAG”, or
-
--   “W3c/WAI” -\> “Teach and Advocate”
+-   “W3c/WAI” -> “Teach and Advocate”
+-   “W3c/WAI” -> “Standards/Guidelines” -> “Authoring Tools – ATAG”, -> “ATAG at a glance”, or
 
 ### Education
 
@@ -98,51 +105,11 @@ These briefs could live under
 improving the existing one. Inaccessibility of education and training tools can
 potentially exclude people with disabilities from training opportunities.
 
-Requirements to discuss:
-
--   Ability to adapt the presentation of the course content to user preferences
-
--   Ability to define the reading order
-
--   Ability to support navigation through lessons, units, and modules using
-    structural markup
-
--   Ability to communicate information about the progress of students on a given
-    course
-
--   Ability to provide, identify, and present equivalent alternatives for images
-    and multimedia
-
--   Ability to submit and review submissions for quizzes and other assignments
-
 ### Publishing
 
 **Rationale:** Sometimes content creators provide accessible content, but
 accessibility features disappear in the publishing phase, which renders content
 less accessible for users.
-
-**Requirements to discuss:**
-
--   Ability to adapt the presentation of the book content to user preferences
-
--   Ability to define the reading order
-
--   Ability to support navigation through sections, chapters, and other content
-    units using structural markup
-
--   Ability to navigate to print pages in digital publications
-
--   Ability to provide, identify, and present equivalent alternatives for images
-    and multimedia
-
-### Health Care Sector
-
-**Rationale:** Proliferation of online healthcare systems makes it crucial to
-include accessibility on healthcare providing platforms. Inaccessibility of
-healthcare providing platforms can potentially exclude people with disabilities
-from online healthcare systems.
-
-**Requirements to discuss: [TBD]**
 
 ## Future Ideas Could Include
 
@@ -153,23 +120,15 @@ inaccessibility can potentially exclude people with disabilities from
 participating in meetings, taking courses, and other activities.
 
 **Requirements to discuss:**
-
 -   Ability to include human captions.
-
 -   Provision of automated captions for when human captions are not available.
-
 -   Ability to include sign languages.
-
 -   Ability to identify the current speaker.
-
 -   Ability to rearrange windows within the tool.
-
 -   Ability to toggle between standard and simplified view.
-
 -   Ability to test audio and video before joining a meeting.
 
 **References**
-
 -   [Accessibility of Remote Meetings](https://www.w3.org/TR/remote-meetings/)
 
     -   [Creating accessible remote meeting software
@@ -185,17 +144,12 @@ content. Inaccessibility of such tools can potentially exclude users from
 school, faculty, work, and other environments.
 
 **Requirements to discuss**
-
 -   Ability to communicate the start and end of headings, links, lists, and
     annotations.
-
 -   Ability to read the document with and without annotations.
-
 -   Ability to move to the annotation and back to the document.
-
 -   Ability to select text and associate it to an annotation.
 
 **References**
-
 -   [Collaboration tool
     accessibility](https://www.w3.org/WAI/APA/task-forces/research-questions/wiki/Collaboration_Tool_Accessibility)
