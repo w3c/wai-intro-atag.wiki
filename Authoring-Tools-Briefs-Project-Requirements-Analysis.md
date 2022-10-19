@@ -68,4 +68,4 @@ Help tool creators to:
 
 ## Future Ideas
 
-If you are interested, see [Future ideas](https://github.com/w3c/wai-intro-atag/wiki/future)
+If you are interested, see [Ideas for future iteration](https://github.com/w3c/wai-intro-atag/wiki/future)
