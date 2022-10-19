@@ -63,3 +63,9 @@ Help tool creators to:
 **Rationale:** Pretty much everyone these days can become a content author through social media. Social media platforms have a significant impact when supporting content creators in generating accessible content.
 
 **Examples:** If authors can upload images to your social media platform, make sure they can also include alternative texts for those images
+
+---
+
+## Future Ideas
+
+If you are interested, see [Future ideas](/future/)
