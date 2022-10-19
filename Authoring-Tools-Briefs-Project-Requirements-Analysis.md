@@ -68,4 +68,4 @@ Help tool creators to:
 
 ## Future Ideas
 
-If you are interested, see [Future ideas](/future/)
+If you are interested, see [Future ideas](./future/)
