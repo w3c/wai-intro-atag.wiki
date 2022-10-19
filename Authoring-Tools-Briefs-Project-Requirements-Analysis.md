@@ -10,6 +10,8 @@ This page explores the development of briefs addressing specific authoring tool 
 -   provide examples of how tool creators  can implement ATAG that speak the creator's language
 -   raise awareness on and uptake of ATAG
 
+These pages do not intend to either rewrite or paraphrase the whole ATAG suite. Instead, they are intended as useful hints for helping tool creators understand why ATAG applies to them.
+
 ## Audiences
 
 -   Primary audiences:
