@@ -14,12 +14,9 @@ These pages do not intend to either rewrite or paraphrase the whole ATAG suite. 
 
 ## Audiences
 
--   Primary audiences:
-    -   Authoring tool creators
-    -   Authoring tool vendors
--   Indirect (secondary) audiences:
-    -   Project managers
-    -   Product owners
+-   Authoring tool creators/vendors
+-   Authoring tool project managers
+-   Authoring tool  product owners
 
 ## Goals
 
@@ -31,9 +28,9 @@ Help tool creators to:
 
 ## Use Cases
 
--   We are hosting an accessible course on our XYZ eLearning platform. We don't understand why ATAG applies to us. We would benefit from some examples to get the gist of what ATAG is and why it applies to us.
--   We are publishing a book in several formats, including word processing, HTML, and ePub. We need to know which accessibility requirements fall under the publishing process
--   We are creating a social media tool and would like to know why ATAG applies to us.
+-   We maintain a learning management system (LMS). We don't understand why ATAG applies to us. We would benefit from some examples to get the gist of what ATAG is and why it applies to us.
+-   We are responsible for a tool that can publish books in different formats, including word processing, HTML, and ePub. We are not clear on why ATAG applies to us. We would benefit from some examples to get the gist  of what ATAG is and why it applies to us.
+-   We are updating an existing social media tool and would like to know why ATAG applies to us.
 
 ## Proposal
 
