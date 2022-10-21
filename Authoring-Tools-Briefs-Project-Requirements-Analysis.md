@@ -1,4 +1,4 @@
-# [Draft] Authoring Tools Briefs Project Requirements Analysis
+# [Draft] ATAG Briefs Project Requirements Analysis
 
 ## Introduction
 
