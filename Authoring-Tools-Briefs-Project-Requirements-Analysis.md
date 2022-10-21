@@ -1,1 +1,1 @@
-Moved to [ATAG Briefs](./atag-briefs/)
+tMoved to [ATAG Briefs](./atag-briefs-requirements-analysis/)
