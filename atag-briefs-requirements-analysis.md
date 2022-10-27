@@ -41,6 +41,7 @@ Help tool creators to:
 -   Host the briefs under:
     -   “W3c/WAI” -> “Teach and Advocate”, or
     -   “W3c/WAI” -> “Standards/Guidelines” -> “Authoring Tools – ATAG”
+-   Use these pages to push people to them and make it easier for them to get to the relevant documents. WAI website navigation can be decided later on.
 -   Introduce and link to these briefs from ATAG Overview,  ["Who ATAG is for"](https://www.w3.org/WAI/standards-guidelines/atag/#who-atag-is-for) section.
 -   Provide persona quotes that illustrate why having an accessible tool is needed.
 -   Tie these quotes to relevant parts in [ATAG at a glance](https://www.w3.org/WAI/standards-guidelines/atag/glance/)
