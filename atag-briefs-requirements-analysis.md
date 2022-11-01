@@ -38,7 +38,7 @@ Create three individual pages (briefs) for different industry sectors.
 
 -   Start with education sector to leverage EOWG's expertise and to create the framework
 -   Explore other sectors for later and pick up two more, including:
-    -   Publishing
+    -   Digital Publication
     -   Social media
     -   No-code tools
 -   Use these pages to push people to them and make it easier for them to get to the relevant documents. WAI website navigation can be decided later. Possibilities include:
@@ -54,7 +54,7 @@ Create three individual pages (briefs) for different industry sectors.
 
 **Examples:** If you plan to include a discussion board in your tool, make sure it is accessible
 
-### Publishing
+### Digital Publication
 
 **Rationale:** Sometimes content creators provide accessible content, but accessibility features disappear in the publishing phase, which renders content less accessible for users.
 
