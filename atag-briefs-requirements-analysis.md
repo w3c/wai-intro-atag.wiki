@@ -34,10 +34,13 @@ Help tool creators to:
 
 ## Proposal
 
--   Create three individual pages (briefs) for the following sectors.
-    -   Education
+Create three individual pages (briefs) for different industry sectors.
+
+-   Start with education sector to leverage EOWG's expertise and to create the framework
+-   Explore other sectors for later and pick up two more, including:
     -   Publishing
     -   Social media
+    -   No-code tools
 -   Use these pages to push people to them and make it easier for them to get to the relevant documents. WAI website navigation can be decided later. Possibilities include:
     -   “W3c/WAI” -> “Teach and Advocate”, or
     -   “W3c/WAI” -> “Standards/Guidelines” -> “Authoring Tools – ATAG”
