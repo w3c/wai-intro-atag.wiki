@@ -29,7 +29,7 @@ Help tool creators to:
 ## Use Cases
 
 -   We maintain a learning management system (LMS). We don't understand why ATAG applies to us. We would benefit from some examples to get the gist of what ATAG is and why it applies to us.
--   We are responsible for a tool that can publish books in different formats, including word processing, HTML, and ePub. We are not clear on why ATAG applies to us. We would benefit from some examples to get the gist  of what ATAG is and why it applies to us.
+-   We maintain a no-code tool that helps users create their website without programming knowledge. We are interested in knowing how we can support the creation of accessible websites.
 -   We are updating an existing social media tool and would like to know why ATAG applies to us.
 
 ## Proposal
@@ -38,9 +38,8 @@ Create three individual pages (briefs) for different industry sectors.
 
 -   Start with education sector to leverage EOWG's expertise and to create the framework
 -   Explore other sectors for later and pick up two more, including:
-    -   Digital Publication
-    -   Social media
     -   No-code tools
+    -   Social media
 -   Use these pages to push people to them and make it easier for them to get to the relevant documents. WAI website navigation can be decided later. Possibilities include:
     -   “W3c/WAI” -> “Teach and Advocate”, or
     -   “W3c/WAI” -> “Standards/Guidelines” -> “Authoring Tools – ATAG”
@@ -54,11 +53,11 @@ Create three individual pages (briefs) for different industry sectors.
 
 **Examples:** If you plan to include a discussion board in your tool, make sure it is accessible
 
-### Digital Publication
+### No-code Tools
 
-**Rationale:** Sometimes content creators provide accessible content, but accessibility features disappear in the publishing phase, which renders content less accessible for users.
+**Rationale:** Making these tools accessible and ensuring they can produce accessible content can help those who are not designers or developers create accessible websites from the ground up.
 
-**Examples:** If you are publishing both digital and hard copies of a book, ensure users can navigate to printed page numbers in the digital copy
+**Examples:** When authors include headings on their pages those headings are accessible visually and programmatically.
 
 ### Social Media
 
